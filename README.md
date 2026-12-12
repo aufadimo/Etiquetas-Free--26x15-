@@ -1,4 +1,10 @@
 # Sistema de Etiquetas Free [26x15]
+> [!WARNING]
+> **🛑 PROJETO DESCONTINUADO**
+> Este repositório não recebe mais atualizações ou manutenção ativa.
+
+* 🚫 **Contribuições:** Não aceitamos mais *pull requests*, *issues* ou novas contribuições.
+* 🔓 **Uso do código:** O código está livre para cópia, estudo, modificação e reutilização.
 
 ## 📋 Sobre o Projeto
 
